@@ -16,25 +16,21 @@ Download and run the installer from [ollama.com/download](https://ollama.com/dow
 
 ## Starting Ollama
 
-After installation, start the Ollama server in a terminal:
+Ollama needs to be running whenever you use the notebooks. The installer
+usually starts it, but after a restart you may need to start it yourself:
 
-```bash
-ollama serve
-```
+- Open the Ollama app, or
+- Run `ollama serve` in a terminal and leave that terminal open
 
-Then pull the model used by the notebook (one-time download, ~4 GB):
+To check that it's running, run `ollama list`. You'll get a connection error if it isn't.
+
+## Downloading the Model
+
+With Ollama running, pull the model (one time only, ~5 GB):
 
 ```bash
 ollama pull llama3.1
 ```
-
-You can verify it's ready:
-
-```bash
-ollama list
-```
-
-You should see `llama3.1` in the output.
 
 ## Python Setup
 
